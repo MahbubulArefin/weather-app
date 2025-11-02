@@ -1,0 +1,200 @@
+/* 
+
+
+
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(to bottom, #87ceeb, #f0f8ff);
+  color: #333;
+}
+
+.App {
+  text-align: center;
+  padding: 2rem;
+}
+
+.weather-card {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 2rem;
+  margin: 2rem auto;
+  border-radius: 15px;
+  max-width: 350px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s;
+}
+
+.weather-card:hover {
+  transform: translateY(-5px);
+}
+
+.weather-card h2 {
+  margin: 0 0 1rem 0;
+  font-size: 1.8rem;
+}
+
+.weather-card p {
+  margin: 0.5rem 0;
+  font-size: 1.1rem;
+}
+
+.search-bar input {
+  padding: 0.6rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  width: 220px;
+  margin-right: 0.5rem;
+}
+
+.search-bar button {
+  padding: 0.6rem 1rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: none;
+  background-color: #4a90e2;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.search-bar button:hover {
+  background-color: #357ab8;
+}
+
+.loader {
+  border: 6px solid #f3f3f3;
+  border-top: 6px solid #4a90e2;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  margin: 1rem auto;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+
+.error {
+  color: red;
+  margin-top: 1rem;
+  font-weight: bold;
+} 
+ */
+
+
+
+
+
+/* App.css */
+
+.App {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column; /* stack title above the search bar */
+    justify-content: center;
+    align-items: center;
+
+    /* make the box roughly square and responsive */
+    width: min(90vmin, 520px);
+    aspect-ratio: 1.4 / 1;
+    gap: 1.25rem; /* spacing between title and form */
+
+    border-radius: 20px;
+    background: linear-gradient(to bottom, #87ceeb, #f0f8ff);
+    box-shadow: 0 12px 25px rgba(43, 45, 66, 0.2);
+    padding: 2rem;
+    text-align: center;
+    color: #2b2d42;
+    user-select: none;
+    backdrop-filter: saturate(180%) blur(10px);
+}
+/* Add body styles for the background */
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #6a85b6 0%, #bac8e0 100%);
+}
+
+/* ensure the form takes the available width so inputs align under the title */
+.App form {
+    width: 100%;
+    max-width: 360px;
+    margin: 0 auto;
+}
+
+.App h1 {
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: #1d3557;
+    /* deep blue */
+    font-size: 1.8rem;
+}
+
+form {
+    margin-bottom: 2.5rem;
+    display: flex;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+input[type="text"] {
+    padding: 0.65rem 1rem;
+    border: 2px solid #a8dadc;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+    width: 70%;
+}
+
+input[type="text"]:focus {
+    outline: none;
+    border-color: #457b9d;
+    box-shadow: 0 0 8px #457b9daa;
+}
+
+button {
+    background-color: #457b9d;
+    border: none;
+    color: white;
+    font-weight: 600;
+    padding: 0.65rem 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.15s ease;
+    width: 30%;
+}
+
+button:hover {
+    background-color: #1d3557;
+    transform: scale(1.05);
+}
+
+.weather-card {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #3a5068;
+}
+
+.weather-card h2 {
+    margin-bottom: 0.75rem;
+    color: #1d3557;
+    font-size: 1.4rem;
+}
+
+.weather-card p {
+    margin: 0.5rem 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    font-weight: 500;
+    color: #2f4254;
+}
